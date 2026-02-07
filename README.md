@@ -40,7 +40,8 @@ Validation rules:
 - Phone number must contain exactly 10 digits
 
 ---
-
+Note: The backend is mocked using JSON Server and is intended for local testing only. 
+In the deployed version, form submission is disabled since no live backend is connected.
 ## Setup Instructions
 
 ### 1. Clone the repository

@@ -26,20 +26,22 @@ export default function App() {
   }, []);
 
   // CREATE + UPDATE
-  const handleSubmit = async (data: User) => {
-    setLoading(true);
-
+ const handleSubmit = async (data: User) => {
+  setLoading(true);
+  try {
     if (selectedUser) {
       await updateUser(selectedUser.id!, data);
       setSelectedUser(null);
     } else {
       await createUser(data);
     }
-
+  } catch (error) {
+    alert("Backend is not available in deployed environment.");
+  } finally {
     setLoading(false);
     setShowForm(false);
-    loadUsers();
-  };
+  }
+};
 
   // DELETE
   const handleDelete = async (id: number) => {
