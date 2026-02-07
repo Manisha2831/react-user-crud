@@ -44,6 +44,6 @@ Validation rules:
 ## Setup Instructions
 
 ### 1. Clone the repository
-```bash
-git clone https://github.com/USERNAME/react-user-crud.git
+
+git clone https://github.com/Manisha2831/react-user-crud.git
 cd react-user-crud
